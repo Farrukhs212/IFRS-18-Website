@@ -48,9 +48,9 @@ All colours live in **one place**: the top of [`app/globals.css`](app/globals.cs
 
 ```css
 :root {
-  --brand: #14532d;        /* Main colour: header, headings, buttons (dark green) */
-  --brand-dark: #0b3a1e;   /* Darker shade: link hover, button hover */
-  --brand-soft: #e8f3ec;   /* Pale tint: highlighted boxes and the current menu item */
+  --brand: #5e2750;        /* Main colour: header, headings, buttons (plum) */
+  --brand-dark: #401a37;   /* Darker shade: link hover, button hover */
+  --brand-soft: #f5e9f2;   /* Pale tint: highlighted boxes and the current menu item */
   --on-brand: #ffffff;     /* Text that sits on top of the main colour */
   --background: #ffffff;   /* Page background (white) */
   ...

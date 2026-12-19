@@ -6,15 +6,15 @@
   =====================================================================
 */
 :root {
-  --brand: #14532d;        /* Main colour: header, headings, buttons (dark green) */
-  --brand-dark: #0b3a1e;   /* Darker shade: link hover, button hover */
-  --brand-soft: #e8f3ec;   /* Pale tint: highlighted boxes and the current menu item */
+  --brand: #5e2750;        /* Main colour: header, headings, buttons (plum) */
+  --brand-dark: #401a37;   /* Darker shade: link hover, button hover */
+  --brand-soft: #f5e9f2;   /* Pale tint: highlighted boxes and the current menu item */
   --on-brand: #ffffff;     /* Text that sits on top of the main colour */
   --background: #ffffff;   /* Page background (white) */
-  --surface: #f6f8f7;      /* Background of cards and boxes */
-  --text: #1a1f1c;         /* Normal body text */
-  --text-muted: #4b5751;   /* Smaller, quieter text (sources, notes) */
-  --border: #d5ddd8;       /* Thin lines around cards and boxes */
+  --surface: #f8f6f8;      /* Background of cards and boxes */
+  --text: #1f1a1e;         /* Normal body text */
+  --text-muted: #574b54;   /* Smaller, quieter text (sources, notes) */
+  --border: #ddd5db;       /* Thin lines around cards and boxes */
 }
 
 /* ----- Below this line: layout and spacing. No colours are set here
